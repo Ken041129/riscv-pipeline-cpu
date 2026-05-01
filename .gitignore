@@ -1,0 +1,36 @@
+# === Vivado 產生的暫存檔 ===
+*.jou
+*.log
+*.str
+*.pb
+.Xil/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+*.gen/
+vivado_*.backup.*
+fsm_encoding.os
+usage_statistics_webtalk.*
+
+# === Verilator 產生 ===
+obj_dir/
+*.vcd
+*.fst
+
+# === 編輯器暫存 ===
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === 編譯產物 ===
+*.o
+*.elf
+*.bin
+*.hex
+*.dump
+build/
